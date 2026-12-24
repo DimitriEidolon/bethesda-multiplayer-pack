@@ -4,12 +4,12 @@
     "releaseCadence":  "monthly",
     "previousReleaseDate":  null,
     "latest":  {
-                   "packVersion":  "6.5.3",
+                   "packVersion":  "6.5.4",
                    "releaseDate":  "2026-12-24",
                    "hotfix":  true,
                    "manifestSha256":  null,
-                   "url":  "https://github.com/DimitriEidolon/bethesda-multiplayer-pack/releases/download/v6.5.3/bethesda-multiplayer-pack-update-6.5.3.zip",
-                   "sha256":  "af9d876d3721b14c72138b7212dd14a6b9104af8524a32cc7549f9983d552be6"
+                   "url":  "https://github.com/DimitriEidolon/bethesda-multiplayer-pack/releases/download/v6.5.4/bethesda-multiplayer-pack-update-6.5.4.zip",
+                   "sha256":  "116ed409b777c1e66297cae152c9536558cffae926aa447413f5ec779a8e3619"
     },
     "previous":  [
 
