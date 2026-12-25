@@ -30,3 +30,9 @@ This repository distributes **only** the pack's own installer, launcher, configu
 ## Reporting Bugs
 
 Hit a snag or crash? **[Open a Bug Report](https://github.com/DimitriEidolon/bethesda-multiplayer-pack/issues/new?template=bug_report.md)** and include your pack version, Windows version, and the step where it happened.
+
+## Support
+
+Everything here is 100% free and open source — third-party mods are never paywalled or sold. If you enjoy the installer and launcher tooling and want to leave a completely optional tip, you can support development on [Ko-fi](https://ko-fi.com/dimitrishadow).
+
+
