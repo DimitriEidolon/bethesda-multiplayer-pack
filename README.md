@@ -14,13 +14,13 @@ Guided Windows installer, launcher, and auto-updater for the **Tale of Two Waste
 
 1. Download **`ttw-nvmp-943-coop-player-pack-v1.1.0-r*.zip`** from [Latest Release](https://github.com/DimitriEidolon/bethesda-multiplayer-pack/releases/latest).
 2. Extract the zip to a clean folder (for example, `C:\Modding\BethesdaMultiplayerPack`).
-3. Double-click **`Start-BethesdaPack.bat`**.
+3. Open the extracted folder (`ttw-nvmp-943-coop-player-pack-v1.1.0`) and double-click **`Start-BethesdaPack.bat`** in that top folder. (`START HERE.txt` next to it explains the same steps. The same start file is also inside `installer-launcher\`.)
 4. Follow the guided setup — it detects existing game, Mod Organizer 2, and mod downloads across your drives, installs prerequisites, and launches the pack when ready.
 
 ## Requirements
 
 - **OS:** Windows 10 or Windows 11 (64-bit) *(Linux / Proton support coming in `r6.5.0`)*
-- **Games:** Legal copies of **Fallout 3: Game of the Year Edition** and **Fallout: New Vegas Ultimate Edition** (Steam, GOG, or Epic)
+- **Games:** Legal copies of **Fallout 3: Game of the Year Edition** and **Fallout: New Vegas Ultimate Edition** from **Steam or GOG** (Epic Games Store and Xbox / Game Pass copies are not supported)
 - **Nexus Mods account:** Free or Premium (used to download third-party mods from their original authors)
 
 ## Third-Party Mods & Credits
@@ -34,5 +34,25 @@ Hit a snag or crash? **[Open a Bug Report](https://github.com/DimitriEidolon/bet
 ## Support
 
 Everything here is 100% free and open source — third-party mods are never paywalled or sold. If you enjoy the installer and launcher tooling and want to leave a completely optional tip, you can support development on [Ko-fi](https://ko-fi.com/dimitrishadow).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
